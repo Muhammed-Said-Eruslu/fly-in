@@ -75,8 +75,7 @@ priority zones. Blocked zones never enter the search.
 
 Each drone's route is the earliest arrival given earlier reservations. This
 sequential method guarantees a valid, terminating schedule for reachable maps,
-but it is not a proof of global minimum turns on arbitrary maps. On every map
-supplied with this subject, it reaches the stated optimum.
+but it is not a proof of global minimum turns on arbitrary maps.
 
 The reverse distance cache uses `O(V + E)` space and is computed once in
 `O((V + E) log V)` time. For `D` drones and a planning horizon of `T` turns,
@@ -94,25 +93,10 @@ to standard error so standard output remains suitable for an evaluator or
 independent checker. It makes queueing and bottlenecks visible while leaving
 the canonical simulation log intact.
 
-## Supplied-map results
-
-| Map | Turns | Subject optimum |
-| --- | ---: | ---: |
-| Easy: linear path | 4 | 4 |
-| Easy: simple fork | 4 | 4 |
-| Easy: basic capacity | 4 | 4 |
-| Medium: dead end trap | 8 | 8 |
-| Medium: circular loop | 10 | 10 |
-| Medium: priority puzzle | 6 | 6 |
-| Hard: maze nightmare | 13 | 13 |
-| Hard: capacity hell | 16 | 16 |
-| Hard: ultimate challenge | 26 | 26 |
-| Optional challenger | 43 | 43 |
-
 ## Resources
 
 - Fly-in subject v3.1 supplied with this project: map grammar, movement
-  rules, output contract, and reference optimum turn counts.
+  rules, output contract, and mandatory performance requirements.
 - Python documentation: [`heapq`](https://docs.python.org/3/library/heapq.html)
   and [`dataclasses`](https://docs.python.org/3/library/dataclasses.html).
 - Hart, Nilsson, and Raphael, *A Formal Basis for the Heuristic
