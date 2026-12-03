@@ -8,10 +8,10 @@ install:
 	$(PYTHON) -m pip install -r requirements-dev.txt
 
 run:
-	$(PYTHON) main.py $(MAP) $(ARGS)
+	@$(PYTHON) main.py $(MAP) $(ARGS)
 
 debug:
-	$(PYTHON) -m pdb main.py $(MAP) $(ARGS)
+	@$(PYTHON) -m pdb main.py $(MAP) $(ARGS)
 
 clean:
 	find . -type d -name __pycache__ -prune -exec rm -rf {} +
