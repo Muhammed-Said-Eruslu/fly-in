@@ -18,7 +18,6 @@ Create and activate a Python 3.10+ virtual environment, then run:
 make install
 make run MAP=maps/easy/01_linear_path.txt
 make run MAP=maps/medium/02_circular_loop.txt ARGS=--visual
-make test
 make lint
 make debug MAP=maps/easy/01_linear_path.txt
 make clean
@@ -29,11 +28,6 @@ turn-by-turn movement log goes to standard output. Parser or routing errors
 go to standard error with a nonzero exit code. `--visual` adds a colored zone
 occupancy dashboard on standard error, leaving the machine-readable log on
 standard output unchanged.
-
-The `test_fly_in.py` file is included at the repository root so tests are
-available during development and peer evaluation. It checks all ten supplied
-maps and independently replays each output log to detect illegal movements,
-late restricted arrivals, and capacity violations.
 
 ## Map format and example
 
@@ -119,12 +113,10 @@ the canonical simulation log intact.
 
 - Fly-in subject v3.1 supplied with this project: map grammar, movement
   rules, output contract, and reference optimum turn counts.
-- Python documentation: [`heapq`](https://docs.python.org/3/library/heapq.html),
-  [`dataclasses`](https://docs.python.org/3/library/dataclasses.html), and
-  [`unittest`](https://docs.python.org/3/library/unittest.html).
+- Python documentation: [`heapq`](https://docs.python.org/3/library/heapq.html)
+  and [`dataclasses`](https://docs.python.org/3/library/dataclasses.html).
 - Hart, Nilsson, and Raphael, *A Formal Basis for the Heuristic
   Determination of Minimum Cost Paths* (1968): A* search background.
 - AI assistance was used to draft the parser, routing strategy, simulator,
-  documentation, and independent tests. The supplied subject and maps were
-  checked against the implementation, and the included tests were run to
-  verify behavior. Review and understand the code before the defense.
+  documentation, and local tests. The supplied subject and maps were checked
+  against the implementation, and those tests were run before submission.

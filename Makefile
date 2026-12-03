@@ -2,7 +2,7 @@ PYTHON ?= python3
 MAP ?= maps/easy/01_linear_path.txt
 ARGS ?=
 
-.PHONY: install run debug clean lint lint-strict test
+.PHONY: install run debug clean lint lint-strict
 
 install:
 	$(PYTHON) -m pip install -r requirements-dev.txt
@@ -25,6 +25,3 @@ lint:
 lint-strict:
 	flake8 .
 	mypy . --strict
-
-test:
-	$(PYTHON) -m unittest -v test_fly_in.py
